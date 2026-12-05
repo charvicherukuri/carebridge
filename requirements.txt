@@ -1,0 +1,16 @@
+# core (runs offline, no GPU)
+pymupdf>=1.24        # PDF text + table-row reconstruction (pdfplumber is used automatically if missing)
+pdfplumber>=0.11
+fastapi>=0.110       # web API + serves the UI
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9   # file uploads
+
+# dev / tests / synthetic data
+reportlab>=4.0
+httpx>=0.27
+pytest>=8.0
+
+# optional upgrades (see docs/architecture.md)
+# pytesseract pillow           # OCR fallback for scanned PDFs  (or: paddleocr)
+# gTTS                         # spoken audio (stretch goal, needs internet)
+# transformers torch IndicTransToolkit   # IndicTrans2 neural backend for free-text Telugu

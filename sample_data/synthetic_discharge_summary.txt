@@ -1,0 +1,39 @@
+DISCHARGE SUMMARY
+City Care Hospital, Vijayawada
+Patient Name: Srinivas Rao
+Age/Sex: 76 / F
+Date of Admission: 09/11/2026
+Date of Discharge: 14/11/2026
+
+DIAGNOSIS:
+- Type 2 Diabetes Mellitus
+- Hypertension
+
+DISCHARGE MEDICATIONS
+Sl | Drug | Dose | Route | Frequency | Duration
+1 | Tab Pantoprazole | 40 mg |  | OD | 14 days
+2 | Inj Insulin Glargine | 10 units | SC | HS | continue
+3 | Tab Glimepiride | 1 mg |  | once daily | 30 days
+4 | Tab Metformin | 500 mg |  | BD | continue (before food)
+5 | Tab Atorvastatin | 10 mg |  | HS | continue (with food)
+
+RETURN TO HOSPITAL IMMEDIATELY IF:
+- Blood sugar below 70 mg/dl
+- Fainting or loss of consciousness
+- Repeated vomiting
+- Blurred vision
+
+DIET:
+- Eat small meals many times a day
+- Avoid sugar, sweets and sugary drinks
+- Avoid fried and oily food
+
+ACTIVITY:
+- Walk slowly for 15 to 20 minutes every day
+- Check your blood sugar at home as advised
+
+FOLLOW-UP:
+- 21/11/2026 Diabetology OPD
+- 14/12/2026 General Medicine OPD
+
+Treating Doctor: Dr. A. Rao, MD

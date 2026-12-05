@@ -1,0 +1,58 @@
+Your care plan
+Patient: Srinivas Rao
+Admitted on: 09/11/2026
+Discharged on: 14/11/2026
+
+Why you were in hospital
+- Type 2 Diabetes Mellitus
+- Hypertension
+
+Your medicines
+1. Pantoprazole (tablet)
+   Dose: 40 mg
+   How often: once a day
+   For how long: 14 days
+
+2. Insulin Glargine (injection)
+   Dose: 10 units
+   How often: at bedtime
+   For how long: Keep taking it (no end date is given)
+   How to take: under the skin
+
+3. Glimepiride (tablet)
+   Dose: 1 mg
+   How often: once a day
+   For how long: 30 days
+
+4. Metformin (tablet)
+   Dose: 500 mg
+   How often: twice a day
+   For how long: Keep taking it (no end date is given)
+   How to take: before food
+
+5. Atorvastatin (tablet)
+   Dose: 10 mg
+   How often: at bedtime
+   For how long: Keep taking it (no end date is given)
+   How to take: with food
+
+Go to the hospital immediately if you have:
+- Blood sugar below 70 mg/dl
+- Fainting or loss of consciousness
+- Repeated vomiting
+- Blurred vision
+
+Food
+- Eat small meals many times a day
+- Avoid sugar, sweets and sugary drinks
+- Avoid fried and oily food
+
+Activity
+- Walk slowly for 15 to 20 minutes every day
+- Check your blood sugar at home as advised
+
+Come back for check-ups
+- 21/11/2026 - Diabetology outpatient clinic (OPD)
+- 14/12/2026 - General Medicine outpatient clinic (OPD)
+
+This plan is made only from your discharge summary. Do not change or stop any medicine without asking your doctor.

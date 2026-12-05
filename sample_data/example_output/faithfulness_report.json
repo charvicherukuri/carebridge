@@ -1,0 +1,185 @@
+{
+  "trusted": true,
+  "readability": {
+    "fk_grade": 4.5,
+    "reading_ease": 70.7,
+    "words": 212,
+    "sentences": 48,
+    "avg_sentence_len": 4.4
+  },
+  "timings_s": {
+    "parse": 0.09198167700003523,
+    "extract": 0.0014601099999822509,
+    "verify_source": 0.002680240000017875,
+    "generate_and_verify": 0.009151253999959863,
+    "total": 0.1063304760000392
+  },
+  "flags": [],
+  "extracted": {
+    "patient_name": "Srinivas Rao",
+    "admission_date": "09/11/2026",
+    "discharge_date": "14/11/2026",
+    "diagnoses": [
+      "Type 2 Diabetes Mellitus",
+      "Hypertension"
+    ],
+    "procedures": [],
+    "medications": [
+      {
+        "name": "Pantoprazole",
+        "form": "tab",
+        "dose": "40 mg",
+        "route": null,
+        "freq_raw": "OD",
+        "freq_code": "OD",
+        "duration_raw": "14 days",
+        "duration_kind": "fixed",
+        "duration_value": 14,
+        "duration_unit": "days",
+        "food": null,
+        "page": 1,
+        "source_line": "1 | Tab Pantoprazole | 40 mg | OD | 14 days",
+        "flags": []
+      },
+      {
+        "name": "Insulin Glargine",
+        "form": "inj",
+        "dose": "10 units",
+        "route": "SC",
+        "freq_raw": "HS",
+        "freq_code": "HS",
+        "duration_raw": "continue",
+        "duration_kind": "continue",
+        "duration_value": null,
+        "duration_unit": null,
+        "food": null,
+        "page": 1,
+        "source_line": "2 | Inj Insulin Glargine | 10 units | SC | HS | continue",
+        "flags": []
+      },
+      {
+        "name": "Glimepiride",
+        "form": "tab",
+        "dose": "1 mg",
+        "route": null,
+        "freq_raw": "once daily",
+        "freq_code": "OD",
+        "duration_raw": "30 days",
+        "duration_kind": "fixed",
+        "duration_value": 30,
+        "duration_unit": "days",
+        "food": null,
+        "page": 1,
+        "source_line": "3 | Tab Glimepiride | 1 mg | once daily | 30 days",
+        "flags": []
+      },
+      {
+        "name": "Metformin",
+        "form": "tab",
+        "dose": "500 mg",
+        "route": null,
+        "freq_raw": "BD",
+        "freq_code": "BD",
+        "duration_raw": "continue",
+        "duration_kind": "continue",
+        "duration_value": null,
+        "duration_unit": null,
+        "food": "before_food",
+        "page": 1,
+        "source_line": "4 | Tab Metformin | 500 mg | BD | continue (before food)",
+        "flags": []
+      },
+      {
+        "name": "Atorvastatin",
+        "form": "tab",
+        "dose": "10 mg",
+        "route": null,
+        "freq_raw": "HS",
+        "freq_code": "HS",
+        "duration_raw": "continue",
+        "duration_kind": "continue",
+        "duration_value": null,
+        "duration_unit": null,
+        "food": "with_food",
+        "page": 1,
+        "source_line": "5 | Tab Atorvastatin | 10 mg | HS | continue (with food)",
+        "flags": []
+      }
+    ],
+    "warning_signs": [
+      "Blood sugar below 70 mg/dl",
+      "Fainting or loss of consciousness",
+      "Repeated vomiting",
+      "Blurred vision"
+    ],
+    "diet": [
+      "Eat small meals many times a day",
+      "Avoid sugar, sweets and sugary drinks",
+      "Avoid fried and oily food"
+    ],
+    "activity": [
+      "Walk slowly for 15 to 20 minutes every day",
+      "Check your blood sugar at home as advised"
+    ],
+    "follow_ups": [
+      {
+        "date": "21/11/2026",
+        "note": "Diabetology OPD",
+        "source_line": "- 21/11/2026 Diabetology OPD",
+        "page": 1
+      },
+      {
+        "date": "14/12/2026",
+        "note": "General Medicine OPD",
+        "source_line": "- 14/12/2026 General Medicine OPD",
+        "page": 1
+      }
+    ],
+    "parse_warnings": []
+  },
+  "checks": {
+    "source": {
+      "medicines": 5,
+      "errors": 0,
+      "warnings": 0
+    },
+    "en": {
+      "meds": 5,
+      "meds_present": 5,
+      "doses": 5,
+      "doses_ok": 5,
+      "freqs": 5,
+      "freqs_ok": 5,
+      "durs": 5,
+      "durs_ok": 5,
+      "dates": 2,
+      "dates_ok": 2,
+      "warning_src": 4,
+      "warning_out": 4,
+      "diet_src": 3,
+      "diet_out": 3,
+      "activity_src": 2,
+      "activity_out": 2,
+      "invented": 0
+    },
+    "te": {
+      "meds": 5,
+      "meds_present": 5,
+      "doses": 5,
+      "doses_ok": 5,
+      "freqs": 5,
+      "freqs_ok": 5,
+      "durs": 5,
+      "durs_ok": 5,
+      "dates": 2,
+      "dates_ok": 2,
+      "warning_src": 4,
+      "warning_out": 4,
+      "diet_src": 3,
+      "diet_out": 3,
+      "activity_src": 2,
+      "activity_out": 2,
+      "invented": 0
+    }
+  }
+}
